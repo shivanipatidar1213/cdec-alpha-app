@@ -15,7 +15,7 @@ pipeline {
 
         stage('Checkout') {
             steps {
-                git url: '', branch: 'main'
+                git url: 'https://github.com/shivi-12-byt/cdec-alpha-app.git', branch: 'main'
             }
         }
 
