@@ -34,6 +34,6 @@ additional_tags = {
 
 # ALB Ingress — AWS Load Balancer Controller + API ingress
 enable_alb_ingress  = true
-ingress_host        = "api.infra-software-architect.online"
-acm_certificate_arn = "arn:aws:acm:us-east-1:593402827940:certificate/c7a03da2-5599-4764-82ad-927baff32f0c"
+ingress_host        = "api.mycloudlabz.in"
+acm_certificate_arn = "arn:aws:acm:us-east-1:323443471836:certificate/76c4c5db-4373-4741-9e21-aafd194e3942"
 alb_name            = "cdec-alpha-alb"
